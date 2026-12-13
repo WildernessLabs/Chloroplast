@@ -19,7 +19,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v5
       with:
-        dotnet-version: 8.0.x
+        dotnet-version: 10.0.x
     - name: Calculate version
       id: version
       run: |
@@ -37,7 +37,7 @@ jobs:
     - name: Verify tool by building docs
       run: |
         cd docs
-        dotnet ../toolsrc/Chloroplast.Tool/bin/Release/net8.0/Chloroplast.Tool.dll build
+        dotnet ../toolsrc/Chloroplast.Tool/bin/Release/net10.0/Chloroplast.Tool.dll build
         echo "Documentation build completed successfully"
     - name: Upload Documentation Artifacts
       uses: actions/upload-artifact@v6
